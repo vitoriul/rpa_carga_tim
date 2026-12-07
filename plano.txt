@@ -1,0 +1,5 @@
+Baixar os arquivos-----
+Armazenar em uma pasta JÁ LIMPOS (processo que eu fiz, limpar so o remessa(todos são cyber))-------
+
+Esperar o email de gatilho, fazer a conferencia dos arquivos na pasta ------
+Alerta de email caso esteja faltando um arquivo no txt ou sobrando um arquivo que não está no site--------
