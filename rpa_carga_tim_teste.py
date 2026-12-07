@@ -672,7 +672,6 @@ def busca_e_download():
             avisar_campanhas()
 
         print(f'FIM | modo={modo} | total processado={total}')
-        salvar_debug(driver, 'fim')
 
     except Exception:
         salvar_debug(driver)
